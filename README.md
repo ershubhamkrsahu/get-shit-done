@@ -1,3 +1,5 @@
+> **Recovered project:** This repository was recovered from my previously banned GitHub account [@ShubhamKumarSahu-svg](https://github.com/ShubhamKumarSahu-svg) and is now maintained by [@ershubhamkrsahu](https://github.com/ershubhamkrsahu).
+
 # get-shit-done
 
 > **Live demo:** [https://get-shit-done-ershubhamkrsahu.vercel.app](https://get-shit-done-ershubhamkrsahu.vercel.app)
